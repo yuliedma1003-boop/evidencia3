@@ -1,0 +1,21 @@
+.container{
+    display: flex;
+    width: 800px;
+    height: 700px;
+    outline: 2px solid blue;
+
+}
+
+.franja-horaria{
+    display: flex;
+    outline: 1px solid rgb(207, 17, 17);
+    flex-direction: column-reverse;
+
+}
+
+.hora{
+    box-sizing: border-box ;
+    height: 200px;
+    outline: 1px dashed coral;
+    padding: 50px 20px 20px 20px;
+}
